@@ -58,7 +58,7 @@ analyses". It is not an established finding.
 | S3 missed-finding harm | On 425 reads with ≥1 positive finding, H1 contrast = −0.0223 [−0.047, −0.0026]. Per pathology, only cardiomegaly is individually significant (−0.0208). | Supported on positive reads; heterogeneous by pathology. |
 | S4 reliance (Design 3, 285 pairs, pooled over pathologies) | RAIR 0.41 (58/141) [0.24, 0.58]; RSR 0.77 (36/47) [0.51, 0.98]; over-reliance 0.52 (54/103); under-reliance 0.077 (123/1607). | Descriptive. Readers corrected toward a right AI less than half the time, and followed a wrong AI in about half of the opportunities. |
 
-## Post-hoc observation (not pre-registered; added after results)
+## Post-hoc observation (not pre-specified in the frozen protocol; added after results)
 
 The secondary baseline P4 (learned deferral classifier) had a lower point loss than the candidate P5
 at b*. A post-hoc check (`scripts/posthoc_p4.py` → `results/posthoc/p4_contrasts.json`) gives:
@@ -76,7 +76,7 @@ not "P5 is the best method".
 ## Bottom line
 
 - One of three confirmatory hypotheses is supported (H1). It is practically meaningful but fragile.
-- The pre-registered, pilot-motivated question of whether any review beats AI alone (H3) remains open.
+- The pre-specified (internally frozen), pilot-motivated question of whether any review beats AI alone (H3) remains open.
 - The most robust findings are descriptive:
   - review-all is clearly worse than AI alone in this retrospective setting under Brier loss;
   - risk-based review targeting is worse than no review at moderate budgets.
