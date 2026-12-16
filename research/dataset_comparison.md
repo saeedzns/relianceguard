@@ -6,13 +6,13 @@
 | Accessibility | **Embargoed until 2026-12-31** (paper under TOCHI review); OSF view-only reviewer link exists but is not public | **Public OSF download** | Public (GitHub) | Public | Public (GitHub) |
 | Licence | CC BY 4.0 (after embargo) | **CC BY 4.0** (OSF record) | Not checked (dataset rejected on design grounds) | Per repository (not checked in depth) | MIT (repository LICENSE file; covers the CSV in the repo) |
 | Real human behaviour | Yes (N = 233, per abstract) | **Yes: 227 professional radiologists** | Yes, but unassisted labelling only | **No: synthetic experts** | Yes: >1,100 crowdworkers + 37 dermatologists |
-| Real AI recommendations | Yes (LLM-style, per paper) | **Yes: CheXpert model probabilities** | No | Model scores yes; experts synthetic | **Mostly no**: "AI" advice is relabelled average crowd advice with random perturbation, except dermatology (ResNet-18) |
+| Real AI recommendations | Not verified (paper read at abstract level) | **Yes: CheXpert model probabilities** | No | Model scores yes; experts synthetic | **Mostly no**: "AI" advice is relabelled average crowd advice with random perturbation, except dermatology (ResNet-18) |
 | Independent human decision observed | Yes (multi-step) | **Yes: no-AI environments; Design 3 same case before AI** | Yes | Synthetic | Yes (response_1) |
 | AI-assisted decision observed | Yes | **Yes: 10,480 AI-assisted reads** | No | Synthetic | Yes (response_2) |
 | Ground truth | Fact-check labels | Diagnostic standard from 5 board-certified radiologists (label indeterminacy) | Original CIFAR labels | Fraud labels | Task labels |
 | Review cost observed | Unknown | **Yes: active reading time per read** | No | Capacity simulated | No |
 | Randomisation | Yes (conditions) | **Yes: information environments, within and between readers** | n/a | n/a | Advice source randomised |
-| Sample size | 233 participants | 324 cases × 26 readers/case on average; 227 readers | 10k images × ~50 annotators | 30k × 50 synthetic | 35,670 interactions |
+| Sample size | 233 participants | 324 cases × 26 readers/case on average; 227 readers | Not verified (rejected on design grounds) | 30k × 50 synthetic | 35,670 interactions |
 | Privacy | Unknown until release | De-identified IDs; no patient demographics; radiologist characteristics in debrief survey | Anonymous | Synthetic | De-identified; self-reported demographics |
 | Implementation complexity | Unknown | Moderate (hierarchical pathology schema, 3 designs) | Low | Low-moderate | Low |
 | Feasible by 18 Dec | **No** (embargo) | **Yes** | Yes, but unsuitable | Yes, but synthetic | Yes |
