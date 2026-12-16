@@ -176,3 +176,24 @@ def test_holm():
     assert adj["H1"] == pytest.approx(0.02) and adj["H2"] == pytest.approx(0.04)
     adj2 = holm({"H1": 0.03, "H2": 0.02})
     assert adj2["H2"] == pytest.approx(0.04) and adj2["H1"] == pytest.approx(0.04)
+
+
+def test_bootstrap_mask_restricts_estimate_and_replicates():
+    vals = np.array([1.0, 1.0, 5.0, 5.0])
+    reader = np.array([0, 1, 0, 1])
+    case = np.array([0, 0, 1, 1])
+    r = two_way_bootstrap(vals, reader, case, 300, 4, mask=np.array([True, True, False, False]))
+    assert r.estimate == 1.0 and r.ci_low == pytest.approx(1.0) and r.ci_high == pytest.approx(1.0)
+
+
+def test_final_runner_refuses_without_freeze(tmp_path, monkeypatch):
+    import importlib.util
+
+    from relianceguard.config import ROOT
+    spec = importlib.util.spec_from_file_location("rfe", ROOT / "scripts/run_final_evaluation.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    monkeypatch.setattr(mod, "FREEZE_DOC", tmp_path / "missing.md")
+    monkeypatch.setattr(mod, "FREEZE_MANIFEST", tmp_path / "missing.json")
+    with pytest.raises(SystemExit, match="protocol not frozen"):
+        mod.check_guards(tmp_path)

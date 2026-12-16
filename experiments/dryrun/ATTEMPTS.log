@@ -1,0 +1,17 @@
+2026-12-16T20:24:42.219175+00:00 START commit=DRY-RUN dry_run=True pid=1208
+2026-12-16T20:24:42.364196+00:00 models fitted on development block; loading evaluation block
+2026-12-16T20:24:42.364391+00:00 evaluation block loaded: 7606 reads
+2026-12-16T20:24:42.383400+00:00 FAILED:
+Traceback (most recent call last):
+  File "/home/user/relianceguard/scripts/run_final_evaluation.py", line 101, in run
+    res, per_read = evaluate(ai, scores, nai, cfg, reps, seed, sesoi=cfg["sesoi"])
+                                                                     ~~~^^^^^^^^^
+  File "/home/user/relianceguard/src/relianceguard/config.py", line 38, in __getitem__
+    return self.raw[key]
+           ~~~~~~~~^^^^^
+KeyError: 'sesoi'
+
+2026-12-16T20:24:49.947861+00:00 START commit=DRY-RUN dry_run=True pid=1232
+2026-12-16T20:24:50.058475+00:00 models fitted on development block; loading evaluation block
+2026-12-16T20:24:50.058580+00:00 evaluation block loaded: 7606 reads
+2026-12-16T20:25:47.857672+00:00 COMPLETED; outputs written and hashed

@@ -1,4 +1,7 @@
-# Experimental protocol (v1; DRAFT until `results/PROTOCOL_FREEZE.md` is committed)
+# Experimental protocol (v1)
+
+*Frozen by `results/PROTOCOL_FREEZE.md`. Pilot-informed refinements (H3, secondary error rate,
+E7–E9, SESOI value) are listed in `pilot_report.md` §3.*
 
 ## Data and inclusion
 
@@ -52,6 +55,8 @@ Plus "review all" (b = 1) and P1 unassisted reader (descriptive, no-AI reads).
 ## Budgets
 
 Primary b* = **0.25** (fixed a priori: review a quarter of each reader's AI-assisted worklist).
+SESOI = **0.0011702485** Brier units (10% of dev-pilot oracle gain; `configs/experiment.json`).
+Confirmatory family {H1, H2, H3}, Holm. Bootstrap: 4,000 replicates, seed 20261217.
 Secondary: 0, 0.05, 0.10, 0.20, 0.50, 0.75, 1.0.
 
 ## Development and pilot

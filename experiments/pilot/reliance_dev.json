@@ -1,0 +1,133 @@
+{
+ "n_pairs": 635,
+ "threshold": 0.5,
+ "per_pathology": {
+  "2_airspace_opacity": {
+   "n": 635,
+   "rair_num": 60,
+   "rair_den": 89,
+   "rsr_num": 43,
+   "rsr_den": 67,
+   "over_num": 48,
+   "over_den": 96,
+   "under_num": 58,
+   "under_den": 539,
+   "switch_num": 118,
+   "RAIR": 0.6741573033707865,
+   "RSR": 0.6417910447761194,
+   "overreliance": 0.5,
+   "underreliance": 0.10760667903525047
+  },
+  "34_cardiomediastinal_abnormality": {
+   "n": 635,
+   "rair_num": 70,
+   "rair_den": 138,
+   "rsr_num": 35,
+   "rsr_den": 50,
+   "over_num": 34,
+   "over_den": 76,
+   "under_num": 101,
+   "under_den": 559,
+   "switch_num": 125,
+   "RAIR": 0.5072463768115942,
+   "RSR": 0.7,
+   "overreliance": 0.4473684210526316,
+   "underreliance": 0.1806797853309481
+  },
+  "12_atelectasis": {
+   "n": 635,
+   "rair_num": 36,
+   "rair_den": 52,
+   "rsr_num": 23,
+   "rsr_den": 34,
+   "over_num": 35,
+   "over_den": 64,
+   "under_num": 32,
+   "under_den": 571,
+   "switch_num": 69,
+   "RAIR": 0.6923076923076923,
+   "RSR": 0.6764705882352942,
+   "overreliance": 0.546875,
+   "underreliance": 0.05604203152364273
+  },
+  "41_cardiomegaly": {
+   "n": 635,
+   "rair_num": 63,
+   "rair_den": 103,
+   "rsr_num": 9,
+   "rsr_den": 20,
+   "over_num": 21,
+   "over_den": 33,
+   "under_num": 74,
+   "under_den": 602,
+   "switch_num": 111,
+   "RAIR": 0.6116504854368932,
+   "RSR": 0.45,
+   "overreliance": 0.6363636363636364,
+   "underreliance": 0.12292358803986711
+  },
+  "28_pleural_effusion": {
+   "n": 635,
+   "rair_num": 20,
+   "rair_den": 31,
+   "rsr_num": 0,
+   "rsr_den": 3,
+   "over_num": 3,
+   "over_den": 4,
+   "under_num": 23,
+   "under_den": 631,
+   "switch_num": 36,
+   "RAIR": 0.6451612903225806,
+   "RSR": 0.0,
+   "overreliance": 0.75,
+   "underreliance": 0.03645007923930269
+  },
+  "10_consolidation": {
+   "n": 635,
+   "rair_num": 21,
+   "rair_den": 48,
+   "rsr_num": 5,
+   "rsr_den": 6,
+   "over_num": 4,
+   "over_den": 10,
+   "under_num": 40,
+   "under_den": 625,
+   "switch_num": 36,
+   "RAIR": 0.4375,
+   "RSR": 0.8333333333333334,
+   "overreliance": 0.4,
+   "underreliance": 0.064
+  }
+ },
+ "pooled_over_pathologies": {
+  "rair": {
+   "estimate": 0.5856832971800434,
+   "num": 270,
+   "den": 461,
+   "ci_low": 0.4505007023881196,
+   "ci_high": 0.7095519959318586
+  },
+  "rsr": {
+   "estimate": 0.6388888888888888,
+   "num": 115,
+   "den": 180,
+   "ci_low": 0.4810540540540541,
+   "ci_high": 0.796120999640417
+  },
+  "over": {
+   "estimate": 0.5123674911660777,
+   "num": 145,
+   "den": 283,
+   "ci_low": 0.37444521103896106,
+   "ci_high": 0.6438461686044281
+  },
+  "under": {
+   "estimate": 0.09299688120215481,
+   "num": 328,
+   "den": 3527,
+   "ci_low": 0.06190696132212388,
+   "ci_high": 0.12713581897323353
+  }
+ },
+ "note": "Design 3 order is fixed (unassisted first). Decisions thresholded at 0.5. Agreement is behaviour, not trust."
+}

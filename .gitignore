@@ -10,3 +10,5 @@ data/interim/
 # Protected final-evaluation outputs are committed only after protocol freeze.
 .env
 *.key
+experiments/dryrun/*
+!experiments/dryrun/ATTEMPTS.log

@@ -20,13 +20,14 @@ block with policy selections fixed:
 
 This resamples both random factors, so it is conservative for crossed designs. It captures
 sampling variability of readers and cases for the **fixed fitted policies**. It does **not**
-capture variability from fitting the policies on development data; that is reported as a
-limitation and probed in a sensitivity analysis (policy refits on bootstrap resamples of the
-development block, exploratory).
+capture variability from fitting the policies on development data. That is reported as a
+limitation. Its size was probed only on development data: H1 and H3 point estimates across three
+alternative cross-fitting fold seeds (`pilot_report.md`). Refits on bootstrap resamples were
+planned but **not implemented**.
 
 ## Multiplicity
 
-Confirmatory family {H1, H2}: Holm–Bonferroni at α = 0.05. Secondary and exploratory analyses
+Confirmatory family {H1, H2, H3}: Holm–Bonferroni at α = 0.05 (H3 added after the dev pilot and before the freeze). Secondary and exploratory analyses
 are unadjusted and are reported with CIs, not verdicts.
 
 ## Practical significance (SESOI)
@@ -47,6 +48,7 @@ of the achievable benefit of targeting.
 ## Effect sizes reported
 
 Absolute Δ in Brier units; Δ as a percentage of θ_P0; and Δ as a share of the oracle gain.
+Frozen SESOI value: 0.0011702485.
 
 ## Reliance metrics (S4)
 

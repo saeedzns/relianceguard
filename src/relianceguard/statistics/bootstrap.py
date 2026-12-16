@@ -51,14 +51,23 @@ def weighted_means(values: np.ndarray, w: np.ndarray) -> np.ndarray:
 
 def two_way_bootstrap(values: np.ndarray, reader: np.ndarray, case: np.ndarray,
                       replicates: int, seed: int, alpha: float = 0.05,
-                      weights: np.ndarray | None = None) -> BootResult:
+                      weights: np.ndarray | None = None,
+                      mask: np.ndarray | None = None) -> BootResult:
+    """Weighted-mean bootstrap. `mask` restricts the statistic to a subset of reads
+    (both the point estimate and every replicate)."""
     values = np.asarray(values, float)
     w = pigeonhole_weights(reader, case, replicates, seed) if weights is None else weights
+    if mask is not None:
+        m = np.asarray(mask, bool)
+        w = w * m[None, :]
+        est = float(values[m].mean())
+    else:
+        est = float(values.mean())
     reps = weighted_means(values, w)
     reps = reps[~np.isnan(reps)]
     lo, hi = np.quantile(reps, [alpha / 2, 1 - alpha / 2])
     p = min(1.0, 2 * min((reps <= 0).mean(), (reps >= 0).mean()))
-    return BootResult(float(values.mean()), float(lo), float(hi), float(p), int(len(reps)))
+    return BootResult(est, float(lo), float(hi), float(p), int(len(reps)))
 
 
 def holm(pvals: dict[str, float]) -> dict[str, float]:

@@ -1,0 +1,427 @@
+{
+ "n_ai_reads": 3783,
+ "n_readers": 136,
+ "n_cases": 195,
+ "n_noai_reads": 3823,
+ "label": "EXPLORATORY PILOT - development block only, out-of-fold scores",
+ "primary_budget": 0.25,
+ "replicates": 1000,
+ "bootstrap_seed": 20261217,
+ "confirmatory": {
+  "H1_P5_minus_P3c": {
+   "estimate": -0.00740407585558199,
+   "ci_low": -0.013295077906298186,
+   "ci_high": -0.002301520490409397,
+   "p_two_sided": 0.002,
+   "replicates": 1000,
+   "p_holm": 0.004,
+   "verdict": "significant, as hypothesised, practically meaningful"
+  },
+  "H2_P5_minus_P2": {
+   "estimate": -0.0025203039137060537,
+   "ci_low": -0.004688113039693802,
+   "ci_high": -0.00022556187860286905,
+   "p_two_sided": 0.028,
+   "replicates": 1000,
+   "p_holm": 0.028,
+   "verdict": "significant, as hypothesised, practically meaningful"
+  },
+  "H3_P5_minus_P0": {
+   "estimate": 0.0033687497338972597,
+   "ci_low": 0.0014356427189420136,
+   "ci_high": 0.006018356823206329,
+   "p_two_sided": 0.0,
+   "replicates": 1000,
+   "p_holm": 0.0,
+   "verdict": "significant, as hypothesised, practically meaningful"
+  },
+  "sesoi": null,
+  "oracle_gain_at_bstar": 0.011702485038769937,
+  "theta_P0": 0.06251228742620495
+ },
+ "complementarity_S1": {
+  "AI_alone_on_AI_reads": {
+   "estimate": 0.06251228742620495,
+   "ci_low": 0.053529032535160385,
+   "ci_high": 0.07312176173399627,
+   "p_two_sided": 0.0,
+   "replicates": 1000
+  },
+  "AI_assisted_reader_all_reviewed": {
+   "estimate": 0.08564660615120274,
+   "ci_low": 0.07257564057738565,
+   "ci_high": 0.10006304306321939,
+   "p_two_sided": 0.0,
+   "replicates": 1000
+  },
+  "assisted_minus_AI_alone": {
+   "estimate": 0.023134318724997795,
+   "ci_low": 0.015058234410787652,
+   "ci_high": 0.03224802537733625,
+   "p_two_sided": 0.0,
+   "replicates": 1000
+  },
+  "unassisted_reader_on_noAI_reads": {
+   "estimate": 0.09548670708431424,
+   "ci_low": 0.08028871345681302,
+   "ci_high": 0.11185375958722922,
+   "p_two_sided": 0.0,
+   "replicates": 1000
+  },
+  "unassisted_minus_AI_alone_on_noAI_reads": {
+   "estimate": 0.03321064988665098,
+   "ci_low": 0.023598997134253737,
+   "ci_high": 0.043214655855323476,
+   "p_two_sided": 0.0,
+   "replicates": 1000
+  },
+  "share_reads_review_helps(V>0)": 0.5646312450436162,
+  "share_reads_review_hurts(V<0)": 0.43536875495638383
+ },
+ "harm_S3": {
+  "n_reads_with_positive": 1051,
+  "H1_contrast_on_positive_reads": {
+   "estimate": -0.022495670738978752,
+   "ci_low": -0.038847585569076255,
+   "ci_high": -0.007234603017200698,
+   "p_two_sided": 0.006,
+   "replicates": 1000
+  },
+  "per_pathology": {
+   "2_airspace_opacity": {
+    "P5_minus_P3c": {
+     "estimate": -0.005575914655035685,
+     "ci_low": -0.015059304110801083,
+     "ci_high": 0.004637970215107493,
+     "p_two_sided": 0.292,
+     "replicates": 1000
+    },
+    "AI_brier": 0.1297448585778483,
+    "assisted_reader_brier": 0.13563851877610364
+   },
+   "34_cardiomediastinal_abnormality": {
+    "P5_minus_P3c": {
+     "estimate": -0.003094142894528153,
+     "ci_low": -0.015951903330973797,
+     "ci_high": 0.011092679281133052,
+     "p_two_sided": 0.632,
+     "replicates": 1000
+    },
+    "AI_brier": 0.09234499074808353,
+    "assisted_reader_brier": 0.1339001434337827
+   },
+   "12_atelectasis": {
+    "P5_minus_P3c": {
+     "estimate": -0.006334725812846946,
+     "ci_low": -0.015379141462063971,
+     "ci_high": 0.0009694074186445471,
+     "p_two_sided": 0.114,
+     "replicates": 1000
+    },
+    "AI_brier": 0.06943362410785091,
+    "assisted_reader_brier": 0.08375343641818662
+   },
+   "41_cardiomegaly": {
+    "P5_minus_P3c": {
+     "estimate": -0.010729433967750461,
+     "ci_low": -0.02084891158790868,
+     "ci_high": -0.0013573210649583361,
+     "p_two_sided": 0.028,
+     "replicates": 1000
+    },
+    "AI_brier": 0.053435553793285746,
+    "assisted_reader_brier": 0.09898022750991275
+   },
+   "28_pleural_effusion": {
+    "P5_minus_P3c": {
+     "estimate": -0.00953942851176315,
+     "ci_low": -0.018480981788112066,
+     "ci_high": -0.0018912597320762195,
+     "p_two_sided": 0.002,
+     "replicates": 1000
+    },
+    "AI_brier": 0.011786518636003171,
+    "assisted_reader_brier": 0.029004518152260114
+   },
+   "10_consolidation": {
+    "P5_minus_P3c": {
+     "estimate": -0.009150809291567539,
+     "ci_low": -0.016609924328965058,
+     "ci_high": -0.003465120129240653,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "AI_brier": 0.01832817869415808,
+    "assisted_reader_brier": 0.032602792616970654
+   }
+  }
+ },
+ "ai_calibration": {
+  "2_airspace_opacity": {
+   "ece_10bin_raw_ai": 0.15938461538461535,
+   "prevalence": 0.15384615384615385,
+   "mean_ai_prob": 0.3132307692307692
+  },
+  "34_cardiomediastinal_abnormality": {
+   "ece_10bin_raw_ai": 0.08846153846153848,
+   "prevalence": 0.13333333333333333,
+   "mean_ai_prob": 0.19420512820512822
+  },
+  "12_atelectasis": {
+   "ece_10bin_raw_ai": 0.0661025641025641,
+   "prevalence": 0.11282051282051282,
+   "mean_ai_prob": 0.13041025641025641
+  },
+  "41_cardiomegaly": {
+   "ece_10bin_raw_ai": 0.11461538461538462,
+   "prevalence": 0.05128205128205128,
+   "mean_ai_prob": 0.15984615384615386
+  },
+  "28_pleural_effusion": {
+   "ece_10bin_raw_ai": 0.05246153846153846,
+   "prevalence": 0.035897435897435895,
+   "mean_ai_prob": 0.07492307692307693
+  },
+  "10_consolidation": {
+   "ece_10bin_raw_ai": 0.06220512820512819,
+   "prevalence": 0.02564102564102564,
+   "mean_ai_prob": 0.07953846153846154
+  }
+ },
+ "estimator_quality": {
+  "corr(R_AI_hat, L0)": 0.700750954623184,
+  "corr(R_review_hat, L1)": 0.5426700655795829,
+  "corr(V_hat, V)": 0.12738568791253282,
+  "corr(P3c score, V)": -0.1748969722872636,
+  "mean_R_AI_hat_minus_L0": 0.0030304664783292745,
+  "mean_R_review_hat_minus_L1": 0.00033662522441392376,
+  "spearman(P5,P3c)": -0.6725885167048388,
+  "selection_overlap_P5_P3c_at_bstar": 0.10103092783505155
+ },
+ "exploratory_E4": {
+  "H1_excluding_design3": {
+   "estimate": -0.0073101795610969935,
+   "ci_low": -0.01401285864780803,
+   "ci_high": -0.0018687306753372606,
+   "p_two_sided": 0.01,
+   "replicates": 1000
+  }
+ },
+ "runtime_seconds_evaluate": 15.41541225900005,
+ "proposed_sesoi": 0.0011702485038769938,
+ "runtime_seconds_crossfit_25_fits": 1.216080393999846,
+ "pooled_meta_expert_E6": {
+  "individual_review_all_loss": 0.08564660615120274,
+  "pooled_review_all_loss": 0.056817665727448174,
+  "ai_alone_loss_case_env_level": 0.06204042735042734,
+  "individual_share_V_positive": 0.5646312450436162,
+  "pooled_share_V_positive": 0.6692307692307692,
+  "n_case_env_units": 390,
+  "mean_readers_per_unit": 9.7
+ },
+ "environment": {
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0",
+  "machine": "x86_64",
+  "cpus": 4
+ },
+ "extensions": {
+  "secondary_error_rate": {
+   "threshold": 0.5,
+   "AI_alone": {
+    "estimate": 0.07692307692307693,
+    "ci_low": 0.06007212619251912,
+    "ci_high": 0.09621954609400225,
+    "p_two_sided": 0.0,
+    "replicates": 1000
+   },
+   "review_all": {
+    "estimate": 0.1271037095779364,
+    "ci_low": 0.10617563456151818,
+    "ci_high": 0.14904221791103647,
+    "p_two_sided": 0.0,
+    "replicates": 1000
+   },
+   "review_all_minus_AI": {
+    "estimate": 0.050180632654859454,
+    "ci_low": 0.03209283364528387,
+    "ci_high": 0.06952189431962097,
+    "p_two_sided": 0.0,
+    "replicates": 1000
+   },
+   "P5_minus_P3c_at_bstar": {
+    "estimate": -0.010177108115252445,
+    "ci_low": -0.022823069360589168,
+    "ci_high": 0.0012716134997688383,
+    "p_two_sided": 0.098,
+    "replicates": 1000
+   },
+   "P5_minus_P0_at_bstar": {
+    "estimate": 0.00920785972332364,
+    "ci_low": 0.005204251952288824,
+    "ci_high": 0.014354444309526546,
+    "p_two_sided": 0.0,
+    "replicates": 1000
+   },
+   "false_negative_rate_AI": 0.5992871690427699,
+   "false_negative_rate_review_all": 0.4088594704684318,
+   "false_positive_rate_AI": 0.027442847496865052,
+   "false_positive_rate_review_all": 0.10041477765988231
+  },
+  "E8_P5plus_abstaining": {
+   "review_rate": 0.037007665873645255,
+   "P5plus_minus_P0": {
+    "estimate": 0.00015634177636796194,
+    "ci_low": -0.0003192384196612177,
+    "ci_high": 0.0008085279145853186,
+    "p_two_sided": 0.65,
+    "replicates": 1000
+   }
+  },
+  "E7_recalibrated_reader": {
+   "review_all_minus_AI": {
+    "estimate": 0.0016696912404693346,
+    "ci_low": -0.006927446647023906,
+    "ci_high": 0.01025524501052308,
+    "p_two_sided": 0.71,
+    "replicates": 1000
+   },
+   "P5_selection_minus_P0": {
+    "estimate": -0.00022062730533074974,
+    "ci_low": -0.0025172169735318034,
+    "ci_high": 0.002487371390804845,
+    "p_two_sided": 0.822,
+    "replicates": 1000
+   },
+   "oracle_like_share_V_positive": 0.6915146708961142
+  },
+  "E9_asymmetric_costs": {
+   "FN:FP=1": {
+    "threshold": 0.5,
+    "AI_cost": 0.07472023966869326,
+    "review_all_cost": 0.1271037095779364,
+    "review_all_minus_AI": {
+     "estimate": 0.0523834699092431,
+     "ci_low": 0.033584795352738145,
+     "ci_high": 0.07173334116739409,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.009780597409463389,
+     "ci_low": 0.005417605606308072,
+     "ci_high": 0.015284283684478,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.018768173407348664,
+     "ci_low": 0.006965722696029665,
+     "ci_high": 0.03161883077065945,
+     "p_two_sided": 0.002,
+     "replicates": 1000
+    }
+   },
+   "FN:FP=2": {
+    "threshold": 0.3333333333333333,
+    "AI_cost": 0.12291831879460745,
+    "review_all_cost": 0.18609569125033043,
+    "review_all_minus_AI": {
+     "estimate": 0.06317737245572297,
+     "ci_low": 0.03928865199877787,
+     "ci_high": 0.08853842043105006,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.010837959291567539,
+     "ci_low": 0.005838957901095149,
+     "ci_high": 0.01698341317275187,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.01951713807383911,
+     "ci_low": 0.0032006363545940535,
+     "ci_high": 0.038351945002772385,
+     "p_two_sided": 0.022,
+     "replicates": 1000
+    }
+   },
+   "FN:FP=5": {
+    "threshold": 0.16666666666666666,
+    "AI_cost": 0.1882544717596264,
+    "review_all_cost": 0.28280024671777254,
+    "review_all_minus_AI": {
+     "estimate": 0.09454577495814608,
+     "ci_low": 0.05089603953685016,
+     "ci_high": 0.13693580689639834,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.01616882544717596,
+     "ci_low": 0.007985837386056719,
+     "ci_high": 0.02477384310884966,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.039915411049431665,
+     "ci_low": 0.00902470574010157,
+     "ci_high": 0.07347612021474759,
+     "p_two_sided": 0.02,
+     "replicates": 1000
+    }
+   },
+   "FN:FP=10": {
+    "threshold": 0.09090909090909091,
+    "AI_cost": 0.2737245572297119,
+    "review_all_cost": 0.39188474755485064,
+    "review_all_minus_AI": {
+     "estimate": 0.11816019032513878,
+     "ci_low": 0.039827478333675476,
+     "ci_high": 0.18880263866959843,
+     "p_two_sided": 0.0,
+     "replicates": 1000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.01731430081945546,
+     "ci_low": 0.002169259257937852,
+     "ci_high": 0.030713482943166465,
+     "p_two_sided": 0.028,
+     "replicates": 1000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.057053484888536427,
+     "ci_low": 0.0024354040162002737,
+     "ci_high": 0.1151898567165455,
+     "p_two_sided": 0.044,
+     "replicates": 1000
+    }
+   }
+  },
+  "note": "E7 reader and E9 AI recalibration fitted in-sample on dev (pilot only)"
+ },
+ "stability_across_fold_seeds": [
+  {
+   "fold_seed": 1,
+   "H1": -0.00654403254912327,
+   "H2": -0.001511013196462244,
+   "H3": 0.0043780404511410695
+  },
+  {
+   "fold_seed": 2,
+   "H1": -0.0071016169098599,
+   "H2": -0.0020037350164463833,
+   "H3": 0.00388531863115693
+  },
+  {
+   "fold_seed": 3,
+   "H1": -0.0067186225442770284,
+   "H2": -0.0015407225030090756,
+   "H3": 0.004348331144594237
+  }
+ ]
+}
