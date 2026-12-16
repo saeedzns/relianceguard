@@ -68,6 +68,9 @@ analyses were run for M11.
    reviews in `review/` are self-reviews and are labelled as such.
 5. **Brier difference scale.** Effect sizes of about 0.01 Brier are hard to translate into
    clinical consequences without a validated utility model. None is claimed.
+6. **Possible shared bias between the reference standard and the AI.** The reference readers and
+   the AI's training labels (CheXpert labels were derived from radiology reports) may share
+   systematic tendencies. That would favour the AI. This cannot be tested with these data.
 
 ## 5. What would change the conclusions
 
