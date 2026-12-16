@@ -102,11 +102,12 @@ Pooled over six pathologies on 285 sequential unassisted → assisted read pairs
 |---|---|---|---|
 | RAIR (initially wrong, AI right → switched to right) | 0.41 | 58/141 | [0.24, 0.58] |
 | RSR (initially right, AI wrong → stayed right) | 0.77 | 36/47 | [0.51, 0.98] |
-| Over-reliance (followed a wrong AI) | 0.52 | 54/103 | — |
-| Under-reliance (ignored a right AI after initially disagreeing) | 0.077 | 123/1607 | — |
+| Over-reliance (final answer agreed with a wrong AI) | 0.52 | 54/103 | — |
+| Under-reliance (final answer disagreed with a correct AI) | 0.077 | 123/1607 | — |
 
-Readers adopted correct AI advice less than half the time when they needed it, and followed
-incorrect AI advice in about half of the opportunities. Self-reliance was higher than AI-reliance.
+Readers adopted correct AI advice less than half the time when they needed it, and ended up agreeing
+with incorrect AI advice about half the time it was wrong. Under-reliance is low (7.7%), mostly because
+readers usually agreed with the AI in the first place.
 These rates describe agreement behaviour at a fixed threshold. They are not a measure of trust, and
 denominators for rarer pathologies are small (for example, cardiomegaly RSR is 2/2).
 
