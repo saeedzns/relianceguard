@@ -1,0 +1,32 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check .
+      - name: Unit tests (data-contract tests skip without the downloaded dataset)
+        run: pytest -q
+      - name: Figures rebuild from committed frozen outputs
+        run: python scripts/make_figures.py
+      - name: Frozen-artifact integrity (freeze manifest hashes)
+        run: python scripts/verify_freeze.py
