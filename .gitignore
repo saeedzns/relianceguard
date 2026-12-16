@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# Raw third-party data is never committed; it is re-acquired by scripts/acquire_data.py and checked against data/manifests/.
+data/raw/
+data/interim/
+# Protected final-evaluation outputs are committed only after protocol freeze.
+.env
+*.key
