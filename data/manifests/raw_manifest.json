@@ -1,0 +1,17 @@
+{
+  "dataset": "Collab-CXR",
+  "citation": "Moehring A. et al. A Dataset for Understanding Radiologist-Artificial Intelligence Collaboration. Scientific Data 12, 739 (2025). doi:10.1038/s41597-025-05054-0",
+  "repository": "https://osf.io/z7apq/ (doi:10.17605/OSF.IO/Z7APQ)",
+  "licence": "CC BY 4.0 (OSF node licence record, checked 2026-12-16)",
+  "retrieved": "2026-12-16",
+  "osf_node_last_modified": "2026-12-01T19:09:34",
+  "hash_source": "sha256 values published by OSF file metadata; local files verified equal on download",
+  "files": [
+    {"name": "data_public.txt.gz", "url": "https://osf.io/download/g9rxd/", "local_path": "data/raw/collab_cxr/data_public.txt.gz", "bytes": 36192277, "sha256": "dc510cb01da6d1eaf00f12d73d987867a6985381b5abe0446eeda4ed3e52f0a9", "md5": "2ddfbd92a324c97e8d211b85cdc60a56"},
+    {"name": "debrief_responses_osf.xlsx", "url": "https://osf.io/download/chnxz/", "local_path": "data/raw/collab_cxr/debrief_responses_osf.xlsx", "bytes": 34463, "sha256": "9e203bb0e8aa80ea29a8adfffd71290e370514ec4db025fa2778fb0abc64df5a", "md5": "7f86f2fe31a6f4a41226c90bdea4223d"}
+  ],
+  "not_downloaded": [
+    {"name": "clickstream_public.txt.gz", "reason": "not needed for the research question (64.6 MB)", "sha256": "50324d4a17f6202367406aa3de5a32c26e21cb7cdde0c7b2952f639462cfc59f"},
+    {"name": "chest X-ray images", "reason": "separate Stanford AIMI usage agreement; not used"}
+  ]
+}
