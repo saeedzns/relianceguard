@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>RelianceGuard — one-page summary</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+body{font-family:'DejaVu Serif',Georgia,serif;max-width:46em;margin:auto;font-size:10.5pt;
+line-height:1.42;color:#191919}
+h1,h2,h3{font-family:'DejaVu Sans',sans-serif;line-height:1.2}
+h1.title{font-size:16pt;margin-bottom:.2em} p.subtitle{font-size:11pt;color:#444;margin-top:0}
+h2{font-size:12.5pt;margin-top:1.3em} h3{font-size:11pt}
+blockquote{border-left:3px solid #999;margin-left:0;padding-left:1em;color:#333}
+table{border-collapse:collapse;font-size:9.5pt;margin:.6em 0} th,td{border-bottom:1px solid #ccc;
+padding:2px 8px;text-align:left} figure{margin:.8em 0;text-align:center;break-inside:avoid}
+figcaption{font-size:9pt;color:#444} img{max-width:100%} code{font-size:9pt}
+ol.refs li{font-size:9pt;margin-bottom:2px}
+@page{size:A4;margin:16mm 16mm 18mm 16mm}
+body{font-size:8.6pt;line-height:1.3} h1.title{font-size:13pt} table{font-size:8.2pt} ol.refs li,li{margin-bottom:0}</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">RelianceGuard — one-page summary</h1>
+</header>
+<blockquote>
+<p>Independent, AI-assisted research prototype. Not affiliated with or
+endorsed by any university, hospital or the dataset’s authors.
+Retrospective analysis of public data; no clinical claims.</p>
+</blockquote>
+<p><strong>Question.</strong> If only some AI-assisted decisions can be
+reviewed by a human, which ones should be? Is “review what the AI is
+unsure about” a good rule?</p>
+<p><strong>Data.</strong> Collab-CXR [1]: 227 radiologists and 324 chest
+X-rays, with randomised AI assistance (CC BY 4.0).</p>
+<p><strong>Design.</strong></p>
+<ul>
+<li>Policies send a fixed 25% of each radiologist’s AI-assisted reads to
+that radiologist; the AI decides the rest.</li>
+<li>Evaluation is on 91 unseen radiologists × 129 unseen cases (1701
+reads).</li>
+<li>Uncertainty comes from a two-way bootstrap over readers and cases
+[2].</li>
+<li>The protocol was frozen before a single final run; the attempt is
+logged and the files are hash-verified.</li>
+</ul>
+<p><strong>Findings (Brier loss, lower is better).</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AI alone vs AI-assisted radiologist (review all)</td>
+<td>0.057 vs 0.071: review hurt on average</td>
+</tr>
+<tr class="even">
+<td>Route by calibrated AI uncertainty vs no review</td>
+<td>+0.009 [0.003, 0.017]: <strong>worse than no review</strong></td>
+</tr>
+<tr class="odd">
+<td>H1 value-of-review routing vs uncertainty routing</td>
+<td>−0.008 [−0.015, −0.002], Holm p = 0.026: <strong>supported, but not
+robust</strong> to the alternative reference or site shift</td>
+</tr>
+<tr class="even">
+<td>H2 vs random review</td>
+<td>inconclusive</td>
+</tr>
+<tr class="odd">
+<td>H3 vs AI alone</td>
+<td>+0.001 [−0.0005, 0.004]: inconclusive; no policy beat AI alone</td>
+</tr>
+<tr class="even">
+<td>Pooled “meta-expert” evaluation</td>
+<td>turns review from harmful to helpful: <strong>evaluation design
+drives the conclusion</strong></td>
+</tr>
+<tr class="odd">
+<td>Readers’ probabilities recalibrated</td>
+<td>review-all harm disappears</td>
+</tr>
+<tr class="even">
+<td>Reliance (Design 3)</td>
+<td>adopted a correct AI 41% of the time; agreed with a wrong AI 52% of
+the time</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Take-aways for human oversight.</strong></p>
+<ol type="1">
+<li>Uncertainty-based routing can be worse than no oversight, because
+the human’s errors cluster where the AI is uncertain.</li>
+<li>Evaluate oversight against AI alone, on individual decision-makers,
+under the deployment loss.</li>
+<li>Retrospective results assume routing does not change behaviour. A
+preregistered behavioural experiment is proposed to test this.</li>
+</ol>
+<p><strong>Honest scope.</strong></p>
+<ul>
+<li>This is an evaluation benchmark, not a new method; the simpler
+deferral baseline performed as well as the primary policy.</li>
+<li>One dataset and one AI model.</li>
+<li>The reviews are self-reviews.</li>
+</ul>
+<p><strong>References.</strong> 1. Alex Moehring et al. (2025). A
+Dataset for Understanding Radiologist-Artificial Intelligence
+Collaboration. <em>Scientific Data</em>.
+https://doi.org/10.1038/s41597-025-05054-0</p>
+<ol start="2" type="1">
+<li>Art B. Owen (2007). The pigeonhole bootstrap. <em>The Annals of
+Applied Statistics</em>. https://doi.org/10.1214/07-AOAS122</li>
+</ol>
+</body>
+</html>

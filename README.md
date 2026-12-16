@@ -3,7 +3,8 @@
 **Who should look again? A budget-constrained, individual-reader evaluation of review-routing
 policies on real radiologist–AI interaction data.**
 
-> Independent, AI-assisted research prototype. Not affiliated with or endorsed by any university, hospital or the dataset's authors. Retrospective analysis of a public dataset: no new
+> Independent, AI-assisted research prototype. Not affiliated with or endorsed by any university,
+> hospital or the dataset's authors. Retrospective analysis of a public dataset: no new
 > participants, no ethics approval required or claimed, no clinical or production use.
 
 📄 [Report (PDF)](report/report.pdf) · [One-page summary](report/one_page_summary.pdf) ·
@@ -79,7 +80,7 @@ human review?** And is "review what the AI is unsure about" a good rule?
 | `figures/` | PNG and SVG figures with text alternatives |
 | `report/` | Report and one-page summary (Markdown, HTML, PDF) |
 | `review/` | **Self-reviews** (labelled; not independent peer review) and the issue register |
-| `docs/` | Reproducibility, milestone plan, study materials |
+| `docs/` | Reproducibility guide, code walkthrough |
 | `dashboard/` | Optional read-only results explorer (`pip install -r dashboard/requirements.txt && streamlit run dashboard/app.py`) |
 | `data/` | Data card, licence record, manifests (raw data is downloaded, never committed) |
 
@@ -96,7 +97,7 @@ python scripts/make_figures.py
 ```
 
 See [`docs/reproducibility.md`](docs/reproducibility.md), including why the final runner refuses
-to run twice. A known issue: the minimum versions in `pyproject.toml` are too loose (frozen file);
+to run twice. Commit IDs were rewritten before publication; see [`PROVENANCE.md`](PROVENANCE.md). A known issue: the minimum versions in `pyproject.toml` are too loose (frozen file);
 install from the lock file.
 
 ## AI assistance and authorship

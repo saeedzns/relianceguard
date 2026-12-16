@@ -30,7 +30,7 @@
    read-count contract test). *Status: open, low priority.*
 5. **Single-run guard depends on a clean git tree.** A reproducer without git metadata cannot run
    the final runner. *Status: acceptable by design; documented in `docs/reproducibility.md`.*
-6. **The final run executed on a working tree whose commit (aebf054) included the freeze
+6. **The final run executed on a working tree whose commit (`0554068`, originally `aebf054`; see `PROVENANCE.md`) included the freeze
    manifest.** The guard recomputed all 28 hashes before loading test data. ATTEMPTS.log shows a
    single attempt. *Status: verified.*
 

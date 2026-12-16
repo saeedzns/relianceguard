@@ -1,6 +1,6 @@
 # Hypothesis verdicts — final evaluation v1
 
-Source: `results/final_v1/results.json`, from a single run on frozen commit `aebf054`, completed on the first
+Source: `results/final_v1/results.json`, from a single run on frozen commit `0554068` (originally `aebf054`; see `PROVENANCE.md`), completed on the first
 attempt (`results/final_v1/ATTEMPTS.log`). Held-out block: 91 test readers × 129 test cases, giving
 1701 AI-assisted reads. Inference uses a two-way pigeonhole bootstrap with B = 4000 and seed 20261217.
 Holm correction is applied over {H1, H2, H3}. SESOI = 0.00117 Brier.

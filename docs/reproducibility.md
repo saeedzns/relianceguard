@@ -31,7 +31,7 @@ python scripts/posthoc_p4.py                  # post-hoc, reads frozen per-read 
 ## Why the final test numbers are not "re-runnable"
 `run_final_evaluation.py` (without `--dry-run`) refuses to run when `results/final_v1/results.json`
 exists, the git tree is dirty, or any frozen file's hash differs. This enforces the single-run
-protocol. An external reproducer can clone at commit `aebf054`, acquire the data and run it once.
+protocol. An external reproducer can clone at commit `0554068` (the freeze commit; originally `aebf054`, see `PROVENANCE.md`), acquire the data and run it once.
 Every random element is seeded (partition 20261216, bootstrap 20261217, pilot folds 20261218,
 random policy seeds 0–199), so the outputs should match `results/final_v1/output_manifest.json`.
 This has **not** been independently verified by a third party.

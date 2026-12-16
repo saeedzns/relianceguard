@@ -22,7 +22,8 @@ LABELS = {"P0_ai_only": "P0 AI only", "P2_random": "P2 random", "P3_confidence":
 
 st.set_page_config(page_title="RelianceGuard results explorer", layout="wide")
 st.title("RelianceGuard: frozen results explorer")
-st.caption("Independent, AI-assisted research prototype. Not affiliated with or endorsed by any university, hospital or the dataset's authors. Retrospective analysis of public data; "
+st.caption("Independent, AI-assisted research prototype. Not affiliated with or endorsed by any "
+           "university, hospital or the dataset's authors. Retrospective analysis of public data; "
            "policy values assume no behaviour change under routing (A1). No clinical use.")
 
 res = json.loads((RES / "results.json").read_text())
