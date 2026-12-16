@@ -1,0 +1,52 @@
+{
+ "n_reads": 20960,
+ "n_ai_reads": 10480,
+ "n_readers": 227,
+ "n_cases": 324,
+ "reads_by_design_env": {
+  "1|IN_AI": 2385,
+  "1|IN_NAI": 2385,
+  "1|NIN_AI": 2385,
+  "1|NIN_NAI": 2385,
+  "2|IN_AI": 1980,
+  "2|IN_NAI": 1980,
+  "2|NIN_AI": 1980,
+  "2|NIN_NAI": 1980,
+  "3|IN_AI": 875,
+  "3|IN_NAI": 875,
+  "3|NIN_AI": 875,
+  "3|NIN_NAI": 875
+ },
+ "missing_active_time": 5,
+ "positives_per_target_cases": {
+  "2_airspace_opacity": 52,
+  "34_cardiomediastinal_abnormality": 43,
+  "12_atelectasis": 36,
+  "41_cardiomegaly": 14,
+  "28_pleural_effusion": 12,
+  "10_consolidation": 11
+ },
+ "ai_any_missing_nontarget": 0,
+ "partition": {
+  "test_readers": 91,
+  "test_cases": 129,
+  "reads_by_block_all": {
+   "unused": 9945,
+   "dev": 7606,
+   "test": 3409
+  },
+  "ai_reads_by_block": {
+   "unused": 4996,
+   "dev": 3783,
+   "test": 1701
+  },
+  "ai_reads_test_by_design": {
+   "1": 748,
+   "2": 668,
+   "3": 285
+  },
+  "readers_with_test_ai_reads": 91,
+  "readers_with_dev_ai_reads": 136
+ },
+ "reads_table_sha256_columns": "c8eaf741e48c671a6fec9c43b61120934a299a76838a4cae09511f34060735a2"
+}

@@ -1,0 +1,31 @@
+{
+  "protocol_version": "v1",
+  "raw_file": "data/raw/collab_cxr/data_public.txt.gz",
+  "reference_label": "gt_binary_simple_us",
+  "alt_reference_label": "gt_binary_simple_all",
+  "target_pathologies": [
+    "2_airspace_opacity",
+    "34_cardiomediastinal_abnormality",
+    "12_atelectasis",
+    "41_cardiomegaly",
+    "28_pleural_effusion",
+    "10_consolidation"
+  ],
+  "excluded_ai_pathologies_from_targets": ["106_abnormal", "78_support_device_hardware"],
+  "partition": {"seed": 20261216, "test_reader_fraction": 0.4, "test_case_fraction": 0.4},
+  "budgets": [0.0, 0.05, 0.10, 0.20, 0.25, 0.50, 0.75, 1.0],
+  "primary_budget": 0.25,
+  "random_policy_seeds": 200,
+  "bootstrap": {"replicates": 4000, "seed": 20261217, "alpha": 0.05},
+  "models": {
+    "platt_C": 1.0,
+    "reviewer_spline_knots": 5,
+    "reviewer_spline_degree": 3,
+    "reviewer_ridge_alpha": 1.0,
+    "deferral_C": 1.0,
+    "prob_clip": 0.0001
+  },
+  "pilot": {"crossfit_folds": 5, "seed": 20261218},
+  "reliance_threshold": 0.5,
+  "sesoi_fraction_of_oracle_gain": 0.10
+}

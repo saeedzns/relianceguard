@@ -355,7 +355,7 @@ def main() -> None:
         if m is None:
             raise SystemExit(f"no registry metadata for {ident}; refusing to write from memory")
         rows.append(dict(zip(FIELDS, [ann[0], ident, m.get("title"), "; ".join(m.get("authors") or []),
-                                      m.get("year"), m.get("venue"), *ann[1:], m.get("source", "")])))
+                                      m.get("year"), m.get("venue"), *ann[1:], m.get("source", "")], strict=True)))
     with OUT.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()

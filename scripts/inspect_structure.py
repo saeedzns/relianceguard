@@ -4,6 +4,7 @@ Prints schema, design counts, missingness and per-case prevalence of the referen
 Deliberately computes NO human or AI performance metric.
 """
 import pandas as pd
+
 d=pd.read_csv('data/raw/collab_cxr/data_public.txt.gz',sep='\t',low_memory=False)
 ai=d[d.alg_pred.notna()]
 print(ai.groupby('pathology')['level'].agg(['min','max']).to_string())

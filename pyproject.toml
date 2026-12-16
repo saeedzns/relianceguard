@@ -27,11 +27,16 @@ dev = ["pytest>=8", "ruff>=0.6"]
 where = ["src"]
 
 [tool.ruff]
-line-length = 100
+line-length = 110
 target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "NPY"]
+
+[tool.ruff.lint.per-file-ignores]
+# annotation tables and one-off structural inspection: long literal strings by design
+"scripts/build_source_register.py" = ["E501"]
+"scripts/inspect_structure.py" = ["E501", "E702"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
