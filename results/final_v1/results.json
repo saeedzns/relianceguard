@@ -1,0 +1,618 @@
+{
+ "n_ai_reads": 1701,
+ "n_readers": 91,
+ "n_cases": 129,
+ "n_noai_reads": 1708,
+ "label": "y",
+ "primary_budget": 0.25,
+ "replicates": 4000,
+ "bootstrap_seed": 20261217,
+ "confirmatory": {
+  "H1_P5_minus_P3c": {
+   "estimate": -0.007921947844405251,
+   "ci_low": -0.015252623029005066,
+   "ci_high": -0.0018597794378230267,
+   "p_two_sided": 0.0085,
+   "replicates": 4000,
+   "p_holm": 0.025500000000000002,
+   "verdict": "significant, as hypothesised, practically meaningful"
+  },
+  "H2_P5_minus_P2": {
+   "estimate": -0.0023012506165833815,
+   "ci_low": -0.0050379975916523085,
+   "ci_high": 0.00042267413079559327,
+   "p_two_sided": 0.086,
+   "replicates": 4000,
+   "p_holm": 0.172,
+   "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+  },
+  "H3_P5_minus_P0": {
+   "estimate": 0.0013354911708798748,
+   "ci_low": -0.00046681307946084107,
+   "ci_high": 0.003994066238253651,
+   "p_two_sided": 0.1915,
+   "replicates": 4000,
+   "p_holm": 0.1915,
+   "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+  },
+  "sesoi": 0.0011702485038769938,
+  "oracle_gain_at_bstar": 0.010812593180482062,
+  "theta_P0": 0.05724862825788751
+ },
+ "complementarity_S1": {
+  "AI_alone_on_AI_reads": {
+   "estimate": 0.05724862825788751,
+   "ci_low": 0.044760787223831186,
+   "ci_high": 0.07056400123093168,
+   "p_two_sided": 0.0,
+   "replicates": 4000
+  },
+  "AI_assisted_reader_all_reviewed": {
+   "estimate": 0.07138026306486381,
+   "ci_low": 0.05598514896844228,
+   "ci_high": 0.08899470451719685,
+   "p_two_sided": 0.0,
+   "replicates": 4000
+  },
+  "assisted_minus_AI_alone": {
+   "estimate": 0.014131634806976288,
+   "ci_low": 0.0064743670192481985,
+   "ci_high": 0.023520410823548794,
+   "p_two_sided": 0.0,
+   "replicates": 4000
+  },
+  "unassisted_reader_on_noAI_reads": {
+   "estimate": 0.08064863774882905,
+   "ci_low": 0.06289733470167501,
+   "ci_high": 0.10146404033651397,
+   "p_two_sided": 0.0,
+   "replicates": 4000
+  },
+  "unassisted_minus_AI_alone_on_noAI_reads": {
+   "estimate": 0.023118836812060888,
+   "ci_low": 0.01153094910789688,
+   "ci_high": 0.03721033609379971,
+   "p_two_sided": 0.0,
+   "replicates": 4000
+  },
+  "share_reads_review_helps(V>0)": 0.6255144032921811,
+  "share_reads_review_hurts(V<0)": 0.37448559670781895
+ },
+ "harm_S3": {
+  "n_reads_with_positive": 425,
+  "H1_contrast_on_positive_reads": {
+   "estimate": -0.022298170325490193,
+   "ci_low": -0.04705733934360868,
+   "ci_high": -0.002590375673973389,
+   "p_two_sided": 0.0265,
+   "replicates": 4000
+  },
+  "per_pathology": {
+   "2_airspace_opacity": {
+    "P5_minus_P3c": {
+     "estimate": -0.003999301316872427,
+     "ci_low": -0.017183592208206762,
+     "ci_high": 0.008311935021312411,
+     "p_two_sided": 0.5115,
+     "replicates": 4000
+    },
+    "AI_brier": 0.10692022339800118,
+    "assisted_reader_brier": 0.10643539552616108
+   },
+   "34_cardiomediastinal_abnormality": {
+    "P5_minus_P3c": {
+     "estimate": -0.0073604349911816575,
+     "ci_low": -0.025145676908406363,
+     "ci_high": 0.009313518683136174,
+     "p_two_sided": 0.4,
+     "replicates": 4000
+    },
+    "AI_brier": 0.08190887713109936,
+    "assisted_reader_brier": 0.10917372936507937
+   },
+   "12_atelectasis": {
+    "P5_minus_P3c": {
+     "estimate": -0.007887379229864785,
+     "ci_low": -0.019858520064196493,
+     "ci_high": 0.0025127207534615626,
+     "p_two_sided": 0.1295,
+     "replicates": 4000
+    },
+    "AI_brier": 0.07055643738977073,
+    "assisted_reader_brier": 0.08064171771310993
+   },
+   "41_cardiomegaly": {
+    "P5_minus_P3c": {
+     "estimate": -0.020772005626102295,
+     "ci_low": -0.0361321473650623,
+     "ci_high": -0.008474612675033114,
+     "p_two_sided": 0.0005,
+     "replicates": 4000
+    },
+    "AI_brier": 0.0406777189888301,
+    "assisted_reader_brier": 0.07585429201058201
+   },
+   "28_pleural_effusion": {
+    "P5_minus_P3c": {
+     "estimate": -0.006188420870076426,
+     "ci_low": -0.018299697284855233,
+     "ci_high": 0.001964319824817537,
+     "p_two_sided": 0.1705,
+     "replicates": 4000
+    },
+    "AI_brier": 0.013057965902410346,
+    "assisted_reader_brier": 0.02324659347442681
+   },
+   "10_consolidation": {
+    "P5_minus_P3c": {
+     "estimate": -0.0013241450323339212,
+     "ci_low": -0.009918086203289135,
+     "ci_high": 0.008478770599263788,
+     "p_two_sided": 0.7205,
+     "replicates": 4000
+    },
+    "AI_brier": 0.0303705467372134,
+    "assisted_reader_brier": 0.032929850299823635
+   }
+  }
+ },
+ "ai_calibration": {
+  "2_airspace_opacity": {
+   "ece_10bin_raw_ai": 0.18069767441860465,
+   "prevalence": 0.17054263565891473,
+   "mean_ai_prob": 0.2955813953488372
+  },
+  "34_cardiomediastinal_abnormality": {
+   "ece_10bin_raw_ai": 0.09899224806201551,
+   "prevalence": 0.13178294573643412,
+   "mean_ai_prob": 0.18751937984496125
+  },
+  "12_atelectasis": {
+   "ece_10bin_raw_ai": 0.040620155038759695,
+   "prevalence": 0.10852713178294573,
+   "mean_ai_prob": 0.12651162790697676
+  },
+  "41_cardiomegaly": {
+   "ece_10bin_raw_ai": 0.12581395348837207,
+   "prevalence": 0.031007751937984496,
+   "mean_ai_prob": 0.15108527131782948
+  },
+  "28_pleural_effusion": {
+   "ece_10bin_raw_ai": 0.0541860465116279,
+   "prevalence": 0.03875968992248062,
+   "mean_ai_prob": 0.07992248062015504
+  },
+  "10_consolidation": {
+   "ece_10bin_raw_ai": 0.05937984496124031,
+   "prevalence": 0.046511627906976744,
+   "mean_ai_prob": 0.07255813953488371
+  }
+ },
+ "estimator_quality": {
+  "corr(R_AI_hat, L0)": 0.6802596079830311,
+  "corr(R_review_hat, L1)": 0.5861224475291706,
+  "corr(V_hat, V)": 0.15936422398603833,
+  "corr(P3c score, V)": -0.20858807789614892,
+  "mean_R_AI_hat_minus_L0": 0.0024201618019076263,
+  "mean_R_review_hat_minus_L1": 0.006793509637926987,
+  "spearman(P5,P3c)": -0.7622972996805373,
+  "selection_overlap_P5_P3c_at_bstar": 0.032036613272311214
+ },
+ "exploratory_E4": {
+  "H1_excluding_design3": {
+   "estimate": -0.007505500318973634,
+   "ci_low": -0.015946875108222052,
+   "ci_high": -0.0009302360586011711,
+   "p_two_sided": 0.0225,
+   "replicates": 4000
+  }
+ },
+ "runtime_seconds_evaluate": 11.5416842919999,
+ "extensions": {
+  "secondary_error_rate": {
+   "threshold": 0.5,
+   "AI_alone": {
+    "estimate": 0.06643151087595531,
+    "ci_low": 0.044457112502880855,
+    "ci_high": 0.09091062891091894,
+    "p_two_sided": 0.0,
+    "replicates": 4000
+   },
+   "review_all": {
+    "estimate": 0.10454634528708602,
+    "ci_low": 0.08140565279429891,
+    "ci_high": 0.13015533140493182,
+    "p_two_sided": 0.0,
+    "replicates": 4000
+   },
+   "review_all_minus_AI": {
+    "estimate": 0.038114834411130706,
+    "ci_low": 0.022300703244401605,
+    "ci_high": 0.055000661375661376,
+    "p_two_sided": 0.0,
+    "replicates": 4000
+   },
+   "P5_minus_P3c_at_bstar": {
+    "estimate": -0.012933568489124045,
+    "ci_low": -0.025414635269065115,
+    "ci_high": -0.000757543529452208,
+    "p_two_sided": 0.0365,
+    "replicates": 4000
+   },
+   "P5_minus_P0_at_bstar": {
+    "estimate": 0.0042132079169116205,
+    "ci_low": 0.0008094914666184463,
+    "ci_high": 0.009344114236336873,
+    "p_two_sided": 0.0125,
+    "replicates": 4000
+   },
+   "false_negative_rate_AI": 0.5731857318573186,
+   "false_negative_rate_review_all": 0.41697416974169743,
+   "false_positive_rate_AI": 0.02256999893537741,
+   "false_positive_rate_review_all": 0.07750452464601298
+  },
+  "E8_P5plus_abstaining": {
+   "review_rate": 0.021164021164021163,
+   "P5plus_minus_P0": {
+    "estimate": 0.00036106479423868315,
+    "ci_low": -0.00018463781072835075,
+    "ci_high": 0.0018483211519651683,
+    "p_two_sided": 0.575,
+    "replicates": 4000
+   }
+  },
+  "E7_recalibrated_reader": {
+   "review_all_minus_AI": {
+    "estimate": 0.0018213025294480378,
+    "ci_low": -0.008342554752893479,
+    "ci_high": 0.013688925944629523,
+    "p_two_sided": 0.749,
+    "replicates": 4000
+   },
+   "P5_selection_minus_P0": {
+    "estimate": 0.0003443643072364061,
+    "ci_low": -0.000983778699637619,
+    "ci_high": 0.0026021629369507157,
+    "p_two_sided": 0.7855,
+    "replicates": 4000
+   },
+   "oracle_like_share_V_positive": 0.7095825984714874
+  },
+  "E9_asymmetric_costs": {
+   "FN:FP=1": {
+    "threshold": 0.5,
+    "AI_cost": 0.06564765824025083,
+    "review_all_cost": 0.10454634528708602,
+    "review_all_minus_AI": {
+     "estimate": 0.03889868704683519,
+     "ci_low": 0.020301374320496134,
+     "ci_high": 0.057955867154063576,
+     "p_two_sided": 0.0,
+     "replicates": 4000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.0026455026455026454,
+     "ci_low": -0.0014007651174904293,
+     "ci_high": 0.007571031815273657,
+     "p_two_sided": 0.194,
+     "replicates": 4000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.019008426415833824,
+     "ci_low": 0.005567649852698752,
+     "ci_high": 0.03385602678571429,
+     "p_two_sided": 0.0025,
+     "replicates": 4000
+    }
+   },
+   "FN:FP=2": {
+    "threshold": 0.3333333333333333,
+    "AI_cost": 0.10621203213795806,
+    "review_all_cost": 0.15637860082304528,
+    "review_all_minus_AI": {
+     "estimate": 0.050166568685087204,
+     "ci_low": 0.022447292296602684,
+     "ci_high": 0.07906842124684046,
+     "p_two_sided": 0.0,
+     "replicates": 4000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.0049970605526161085,
+     "ci_low": 0.0002683290616924209,
+     "ci_high": 0.010701468395379988,
+     "p_two_sided": 0.0345,
+     "replicates": 4000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.024201450127376057,
+     "ci_low": 0.0024759161682804108,
+     "ci_high": 0.04839124503680391,
+     "p_two_sided": 0.0305,
+     "replicates": 4000
+    }
+   },
+   "FN:FP=5": {
+    "threshold": 0.16666666666666666,
+    "AI_cost": 0.20801489320007838,
+    "review_all_cost": 0.25308641975308643,
+    "review_all_minus_AI": {
+     "estimate": 0.04507152655300803,
+     "ci_low": -0.006884555532977135,
+     "ci_high": 0.09721410496075289,
+     "p_two_sided": 0.0835,
+     "replicates": 4000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.01048402900254752,
+     "ci_low": -0.002211191576210041,
+     "ci_high": 0.021871510596307122,
+     "p_two_sided": 0.0865,
+     "replicates": 4000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.02224181853811483,
+     "ci_low": -0.01120616215909476,
+     "ci_high": 0.06187570303712039,
+     "p_two_sided": 0.208,
+     "replicates": 4000
+    }
+   },
+   "FN:FP=10": {
+    "threshold": 0.09090909090909091,
+    "AI_cost": 0.24534587497550464,
+    "review_all_cost": 0.3611601019008426,
+    "review_all_minus_AI": {
+     "estimate": 0.11581422692533803,
+     "ci_low": 0.016163052444007883,
+     "ci_high": 0.21474968259106889,
+     "p_two_sided": 0.026,
+     "replicates": 4000
+    },
+    "P5_selection_minus_P0": {
+     "estimate": 0.010484029002547522,
+     "ci_low": -0.02000316889345666,
+     "ci_high": 0.041121123797381726,
+     "p_two_sided": 0.385,
+     "replicates": 4000
+    },
+    "P3c_selection_minus_P0": {
+     "estimate": 0.08877131099353322,
+     "ci_low": 0.034573358509138945,
+     "ci_high": 0.15715120004392102,
+     "p_two_sided": 0.0005,
+     "replicates": 4000
+    }
+   }
+  }
+ },
+ "reliance_design3_S4": {
+  "n_pairs": 285,
+  "threshold": 0.5,
+  "per_pathology": {
+   "2_airspace_opacity": {
+    "n": 285,
+    "rair_num": 14,
+    "rair_den": 31,
+    "rsr_num": 14,
+    "rsr_den": 17,
+    "over_num": 15,
+    "over_den": 31,
+    "under_num": 25,
+    "under_den": 254,
+    "switch_num": 27,
+    "RAIR": 0.45161290322580644,
+    "RSR": 0.8235294117647058,
+    "overreliance": 0.4838709677419355,
+    "underreliance": 0.0984251968503937
+   },
+   "34_cardiomediastinal_abnormality": {
+    "n": 285,
+    "rair_num": 17,
+    "rair_den": 41,
+    "rsr_num": 14,
+    "rsr_den": 18,
+    "over_num": 13,
+    "over_den": 29,
+    "under_num": 31,
+    "under_den": 256,
+    "switch_num": 30,
+    "RAIR": 0.4146341463414634,
+    "RSR": 0.7777777777777778,
+    "overreliance": 0.4482758620689655,
+    "underreliance": 0.12109375
+   },
+   "12_atelectasis": {
+    "n": 285,
+    "rair_num": 3,
+    "rair_den": 14,
+    "rsr_num": 4,
+    "rsr_den": 7,
+    "over_num": 15,
+    "over_den": 23,
+    "under_num": 19,
+    "under_den": 262,
+    "switch_num": 18,
+    "RAIR": 0.21428571428571427,
+    "RSR": 0.5714285714285714,
+    "overreliance": 0.6521739130434783,
+    "underreliance": 0.07251908396946564
+   },
+   "41_cardiomegaly": {
+    "n": 285,
+    "rair_num": 12,
+    "rair_den": 36,
+    "rsr_num": 2,
+    "rsr_den": 2,
+    "over_num": 6,
+    "over_den": 9,
+    "under_num": 33,
+    "under_den": 276,
+    "switch_num": 22,
+    "RAIR": 0.3333333333333333,
+    "RSR": 1.0,
+    "overreliance": 0.6666666666666666,
+    "underreliance": 0.11956521739130435
+   },
+   "28_pleural_effusion": {
+    "n": 285,
+    "rair_num": 8,
+    "rair_den": 10,
+    "rsr_num": 0,
+    "rsr_den": 0,
+    "over_num": 0,
+    "over_den": 1,
+    "under_num": 5,
+    "under_den": 284,
+    "switch_num": 12,
+    "RAIR": 0.8,
+    "RSR": NaN,
+    "overreliance": 0.0,
+    "underreliance": 0.017605633802816902
+   },
+   "10_consolidation": {
+    "n": 285,
+    "rair_num": 4,
+    "rair_den": 9,
+    "rsr_num": 2,
+    "rsr_den": 3,
+    "over_num": 5,
+    "over_den": 10,
+    "under_num": 10,
+    "under_den": 275,
+    "switch_num": 13,
+    "RAIR": 0.4444444444444444,
+    "RSR": 0.6666666666666666,
+    "overreliance": 0.5,
+    "underreliance": 0.03636363636363636
+   }
+  },
+  "pooled_over_pathologies": {
+   "rair": {
+    "estimate": 0.41134751773049644,
+    "num": 58,
+    "den": 141,
+    "ci_low": 0.2424093879976233,
+    "ci_high": 0.5750040849673203
+   },
+   "rsr": {
+    "estimate": 0.7659574468085106,
+    "num": 36,
+    "den": 47,
+    "ci_low": 0.5097946725860155,
+    "ci_high": 0.9750152439024391
+   },
+   "over": {
+    "estimate": 0.5242718446601942,
+    "num": 54,
+    "den": 103,
+    "ci_low": 0.3103326857697912,
+    "ci_high": 0.7251929368341582
+   },
+   "under": {
+    "estimate": 0.07654013690105788,
+    "num": 123,
+    "den": 1607,
+    "ci_low": 0.04733253486961795,
+    "ci_high": 0.11205834945196648
+   }
+  },
+  "note": "Design 3 order is fixed (unassisted first). Decisions thresholded at 0.5. Agreement is behaviour, not trust."
+ },
+ "pooled_meta_expert_E6": {
+  "individual_review_all_loss": 0.07138026306486381,
+  "pooled_review_all_loss": 0.05342444306014725,
+  "ai_alone_loss_case_env_level": 0.060166925064599475,
+  "individual_share_V_positive": 0.6255144032921811,
+  "pooled_share_V_positive": 0.7403100775193798,
+  "n_case_env_units": 258,
+  "mean_readers_per_unit": 6.593023255813954
+ },
+ "E3_alternative_reference": {
+  "H1_P5_minus_P3c": {
+   "estimate": -0.004982970772094846,
+   "ci_low": -0.011722727762666307,
+   "ci_high": 0.0007498858219255431,
+   "p_two_sided": 0.092,
+   "replicates": 4000,
+   "p_holm": 0.276,
+   "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+  },
+  "H2_P5_minus_P2": {
+   "estimate": -0.0018336242203458742,
+   "ci_low": -0.004409423957541926,
+   "ci_high": 0.0007602124472182384,
+   "p_two_sided": 0.158,
+   "replicates": 4000,
+   "p_holm": 0.316,
+   "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+  },
+  "H3_P5_minus_P0": {
+   "estimate": 0.001084913079561043,
+   "ci_low": -0.0007025849896567797,
+   "ci_high": 0.003737117729166668,
+   "p_two_sided": 0.2945,
+   "replicates": 4000,
+   "p_holm": 0.316,
+   "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+  },
+  "sesoi": 0.0011702485038769938,
+  "oracle_gain_at_bstar": 0.011838124835390942,
+  "theta_P0": 0.05509499314128944
+ },
+ "E2_site_shift_tele_to_vinmac": {
+  "n_ai_reads": 668,
+  "confirmatory_contrasts": {
+   "H1_P5_minus_P3c": {
+    "estimate": -0.005124584633233533,
+    "ci_low": -0.013500737835591385,
+    "ci_high": 0.0016120947646415275,
+    "p_two_sided": 0.1465,
+    "replicates": 4000,
+    "p_holm": 0.4395,
+    "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+   },
+   "H2_P5_minus_P2": {
+    "estimate": -0.0008640365672280438,
+    "ci_low": -0.004816580564711,
+    "ci_high": 0.0024262993109691986,
+    "p_two_sided": 0.6215,
+    "replicates": 4000,
+    "p_holm": 1.0,
+    "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+   },
+   "H3_P5_minus_P0": {
+    "estimate": 0.00020721199351297404,
+    "ci_low": -0.0026059878200365067,
+    "ci_high": 0.003026988127306706,
+    "p_two_sided": 0.902,
+    "replicates": 4000,
+    "p_holm": 1.0,
+    "verdict": "inconclusive (Holm-adjusted p >= alpha)"
+   },
+   "sesoi": 0.0011702485038769938,
+   "oracle_gain_at_bstar": 0.010518553685129745,
+   "theta_P0": 0.05747020958083833
+  }
+ },
+ "runtime_seconds": {
+  "fit_all_models": 0.09298897500002568,
+  "score_eval_block": 0.013021300999980667,
+  "total": 31.998836772000004
+ },
+ "environment": {
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "sklearn": "1.10.0",
+  "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+  "cpus": 4
+ },
+ "provenance": {
+  "git_commit": "aebf05476c5543fca392393e0fba27609c5cbd17",
+  "dry_run": false,
+  "config_sha256": "53be470932b97dbe4d6065f815087240737bc61a173737691f813c69fa929f58",
+  "partition_sha256": "ee4c1f8cde03d946a7bcb4fd1386b4b72e282a1ec3d570fabbfee726fd4b80f8",
+  "raw_data_sha256": "dc510cb01da6d1eaf00f12d73d987867a6985381b5abe0446eeda4ed3e52f0a9",
+  "timestamp_utc": "2026-12-16T20:28:04.963940+00:00"
+ }
+}
