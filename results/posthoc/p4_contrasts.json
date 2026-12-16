@@ -1,0 +1,33 @@
+{
+  "label": "POST-HOC, exploratory; not part of the frozen protocol",
+  "budget": 0.25,
+  "n_reads": 1701,
+  "P4_minus_P0": {
+    "estimate": -0.00022891503919263183,
+    "ci_low": -0.0012910247804533682,
+    "ci_high": 0.0010948247249609137,
+    "p_two_sided": 0.652,
+    "replicates": 4000
+  },
+  "P4_minus_P5": {
+    "estimate": -0.0015644062100725064,
+    "ci_low": -0.004240037721742247,
+    "ci_high": 0.00036213686951418693,
+    "p_two_sided": 0.122,
+    "replicates": 4000
+  },
+  "P4_minus_P3c": {
+    "estimate": -0.009486354054477758,
+    "ci_low": -0.016870512127765518,
+    "ci_high": -0.003545209085801757,
+    "p_two_sided": 0.0,
+    "replicates": 4000
+  },
+  "P5_minus_P3c_check": {
+    "estimate": -0.007921947844405251,
+    "ci_low": -0.015252623029005066,
+    "ci_high": -0.0018597794378230267,
+    "p_two_sided": 0.0085,
+    "replicates": 4000
+  }
+}
