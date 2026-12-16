@@ -15,3 +15,7 @@ KeyError: 'sesoi'
 2026-12-16T20:24:50.058475+00:00 models fitted on development block; loading evaluation block
 2026-12-16T20:24:50.058580+00:00 evaluation block loaded: 7606 reads
 2026-12-16T20:25:47.857672+00:00 COMPLETED; outputs written and hashed
+2026-12-16T20:35:24.398321+00:00 START commit=DRY-RUN dry_run=True pid=2062
+2026-12-16T20:35:24.512831+00:00 models fitted on development block; loading evaluation block
+2026-12-16T20:35:24.512961+00:00 evaluation block loaded: 7606 reads
+2026-12-16T20:36:24.254277+00:00 COMPLETED; outputs written and hashed
