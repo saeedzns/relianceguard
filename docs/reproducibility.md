@@ -20,7 +20,7 @@ ruff check . && pytest -q                     # 31 tests; the 5 data tests skip 
 python scripts/verify_freeze.py               # frozen protocol and final outputs unchanged
 python scripts/make_figures.py                # figures/ rebuilt byte-identically from frozen outputs
 
-# Data (public, CC BY 4.0; ~MBs from OSF), SHA-256 verified
+# Data (public, CC BY 4.0; ~35 MB from OSF), SHA-256 verified
 python scripts/acquire_data.py
 python scripts/build_dataset.py               # refuses to write a different partition
 python scripts/run_pilot.py                   # development block only
