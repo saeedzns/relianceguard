@@ -80,6 +80,7 @@ human review?** And is "review what the AI is unsure about" a good rule?
 | `report/` | Report and one-page summary (Markdown, HTML, PDF) |
 | `review/` | **Self-reviews** (labelled; not independent peer review) and the issue register |
 | `docs/` | Reproducibility, milestone plan, study materials |
+| `dashboard/` | Optional read-only results explorer (`pip install -r dashboard/requirements.txt && streamlit run dashboard/app.py`) |
 | `data/` | Data card, licence record, manifests (raw data is downloaded, never committed) |
 
 ## Reproduce
