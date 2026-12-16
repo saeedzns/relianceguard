@@ -12,3 +12,4 @@ data/interim/
 *.key
 experiments/dryrun/*
 !experiments/dryrun/ATTEMPTS.log
+report/build/
